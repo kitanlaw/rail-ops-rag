@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rail-ops-rag": {
+      "command": ".venv/bin/python",
+      "args": ["-m", "railrag.mcp_server"]
+    }
+  }
+}

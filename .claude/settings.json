@@ -1,0 +1,13 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/run-unit-tests.py\"", "timeout": 150 }
+        ]
+      }
+    ]
+  },
+  "enabledMcpjsonServers": ["rail-ops-rag"]
+}

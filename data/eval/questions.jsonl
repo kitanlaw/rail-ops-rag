@@ -1,0 +1,24 @@
+{"qid": "q01", "question": "Why did locomotive 4410 keep overheating?", "relevant": ["wo-2024-0412", "wo-2024-0519"], "kind": "lookup"}
+{"qid": "q02", "question": "What does fault code TM-217 mean?", "relevant": ["man-traction-motor-blower"], "kind": "keyword"}
+{"qid": "q03", "question": "How often should the traction motor blower inertial filter be cleaned in dusty territory?", "relevant": ["man-traction-motor-blower", "wo-2024-0519"], "kind": "lookup"}
+{"qid": "q04", "question": "Which rail car had two hot box alarms within a year?", "relevant": ["wo-2024-0711", "wo-2025-0421"], "kind": "multi_doc"}
+{"qid": "q05", "question": "What must a crew do when a hot bearing detector alarms?", "relevant": ["man-hot-box-response"], "kind": "lookup"}
+{"qid": "q06", "question": "At what wheel impact load does a car have to come out of service?", "relevant": ["man-wheel-impact"], "kind": "lookup"}
+{"qid": "q07", "question": "What failed on unit 5127's dynamic brake?", "relevant": ["wo-2024-0603"], "kind": "keyword"}
+{"qid": "q08", "question": "Why was PLR 5127 losing traction on wet rail?", "relevant": ["wo-2024-0915"], "kind": "lookup"}
+{"qid": "q09", "question": "What caused fault AB-022 on PLR 3302?", "relevant": ["wo-2024-0802"], "kind": "keyword"}
+{"qid": "q10", "question": "Which detector is located at milepost 312.4?", "relevant": ["rt-panhandle-sub", "wo-2024-0711"], "kind": "keyword"}
+{"qid": "q11", "question": "What happened during the January 2025 cold snap?", "relevant": ["inc-2025-0115-cold-snap"], "kind": "lookup"}
+{"qid": "q12", "question": "When should crews add anti-gel additive to locomotive fuel?", "relevant": ["man-cold-weather"], "kind": "lookup"}
+{"qid": "q13", "question": "What was wrong with the positive train control system on 3302?", "relevant": ["wo-2025-0308"], "kind": "lookup"}
+{"qid": "q14", "question": "What turbocharger problem did 4410 have?", "relevant": ["wo-2024-1120"], "kind": "lookup"}
+{"qid": "q15", "question": "What were the top failure modes in Q3 2024?", "relevant": ["rpt-2024-q3-reliability"], "kind": "lookup"}
+{"qid": "q16", "question": "What is the speed limit inside Fort Worth yard?", "relevant": ["rt-fort-worth-yard"], "kind": "lookup"}
+{"qid": "q17", "question": "The engine would not produce power on a freezing morning after sitting overnight. What usually causes that?", "relevant": ["wo-2025-0114", "man-cold-weather", "inc-2025-0115-cold-snap"], "kind": "paraphrase"}
+{"qid": "q18", "question": "A freight car with a flat wheel is hammering the track. What are the rules?", "relevant": ["man-wheel-impact", "wo-2024-1003"], "kind": "paraphrase"}
+{"qid": "q19", "question": "How steep is the climb near milepost 312?", "relevant": ["rt-panhandle-sub"], "kind": "keyword"}
+{"qid": "q20", "question": "Which locomotive series are AC road locomotives?", "relevant": ["fleet-roster"], "kind": "lookup"}
+{"qid": "q21", "question": "What broke at the Hereford grade crossing?", "relevant": ["wo-2025-0226"], "kind": "lookup"}
+{"qid": "q22", "question": "How hot does a bearing have to be before the car must not be moved at all?", "relevant": ["man-hot-box-response"], "kind": "paraphrase"}
+{"qid": "q23", "question": "What is the fuel economy of the 6000 series locomotives?", "relevant": [], "kind": "unanswerable"}
+{"qid": "q24", "question": "Who is the CEO of Prairie Line Railway?", "relevant": [], "kind": "unanswerable"}
